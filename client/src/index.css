@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-paper: #fbfbf8;
+  --color-panel: #ffffff;
+  --color-line: #e6e4dd;
+  --color-ink: #17181c;
+  --color-muted: #8a8d82;
+
+  --color-forest: #35513e;
+  --color-forest-dark: #263b2d;
+  --color-brick: #a8453d;
+  --color-gold: #b8860b;
+}
+
+body {
+  background-color: var(--color-paper);
+  font-family: var(--font-body);
+  color: var(--color-ink);
+}
+
+.font-display { font-family: var(--font-display); }
+.font-mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* signature element: a rotated hang-tag ribbon in the top-left corner of a
+   product card, standing in for a real price tag rather than a flat badge */
+.hang-tag {
+  position: absolute;
+  top: 14px;
+  left: -6px;
+  padding: 3px 12px 3px 14px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 8px 50%);
+  z-index: 10;
+}
+.hang-tag::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  transform: translateY(-50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

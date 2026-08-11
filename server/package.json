@@ -1,0 +1,17 @@
+{
+  "name": "atelier-server",
+  "version": "1.0.0",
+  "description": "Backend for the Atelier storefront — products and orders",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7"
+  }
+}
